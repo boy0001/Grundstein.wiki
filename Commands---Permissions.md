@@ -1,0 +1,1 @@
+A table will list all commands, their permissions and a description.
