@@ -30,7 +30,7 @@
 | | gs.list.others | Allows to use the [name] parameter |
 | | gs.list.radius | Allows to use the [radius] parameter |
 | /gs dispute <message> | gs.dispute | Reports a claim to a staff member with the provided reason|
-| /gs md <tp\|close> <number> [message] | gs.md | Manage reported disputes, teleports to the reporters location **or** close an open dispute with an optional reason |
+| /gs md <tp\|close> <number> [message] | gs.md | *Manage disputes*, teleports to the reporters location **or** close an open dispute with an optional reason |
 | /gs weanywhere | gs.weanywhere | Allows using WorldEdit everywhere. Also depends on `gs.bypass.claim` to build on others claims. Disabled by default, also see `gs.bypass.we` |
 
 ###Console only commands
