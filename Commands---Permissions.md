@@ -39,13 +39,13 @@
 
 
 ####Purging specific chunks
-The purging command is very complex, so here are a few examples for proper usage.
 **Note:** Will probably revised some day!
 
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
 | gs purge <user\|coord\|world\|days> <value> [anothervalue] [regen] | - | Purges chunks as defined |
 
+The purging command is very complex, so here are a few examples for proper usage.
 
 | Command | Purpose |
 |-----------------|-----------------|
@@ -56,22 +56,11 @@ The purging command is very complex, so here are a few examples for proper usage
 
 
 ##Permission nodes which are not related to any command
-gs.place
-Allows to place manuell protection blocks
-Needed for example to disallow auto claim and use blocks only
-See gs.protect
-
-gs.bypass.deny
-Allow players to enter denied areas
-
-gs.bypass.notify
-Do not notify claim owners on entering if notify flag has been set (vanish…)
-
-gs.bypass.pvp
-Allows to use PVP even the pvp flag has been set to deny (maybe some kids like this to troll their players …)
-
-gs.bypass.we
-Allow WorldEdit everywhere at all
-
-gs.bypass.claim
-Can build in area without being owner, add or trust
+| Permission | Purpose |
+|-----------------|-----------------|
+| gs.place | Allows to place manuell protection blocks. Needed for example to disallow auto claim and use blocks only. See `gs.protect` |
+| gs.bypass.deny | Allow players to enter denied areas |
+| gs.bypass.notify | Do not notify claim owners on entering if notify flag has been set |
+| gs.bypass.pvp | Allows to use PVP even the pvp flag has been set to deny |
+| gs.bypass.we | Allow WorldEdit everywhere at all |
+| gs.bypass.claim | Can build in area without being owner, add or trust |
