@@ -21,4 +21,4 @@ Grundstein offers four tiers of permissions. Each tier has varying levels of con
  - Access chests, furnace, hopper...
 
 ###Denied
- - Can not enter, edit or interact with a claim
+ - Can not enter, edit or interact (with) a claim
