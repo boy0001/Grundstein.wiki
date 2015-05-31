@@ -12,32 +12,32 @@
 | | gs.info.others | Allows to provide a player name to see generic information about the player like number of claims |
 | /gs show | gs.show | Highlights the corners of the current chunk and all chunks you own that are connected to it|
 | | gs.show.others | Allows to highlight chunks owned by any player |
-| /gs add <name> [radius\|all] | gs.add | Add a player to your current chunk **or** your claims within given radius **or** all your claims so he can place and break blocks, access chests... |
+| /gs add \<name\> [radius\|all] | gs.add | Add a player to your current chunk **or** your claims within given radius **or** all your claims so he can place and break blocks, access chests... |
 | | gs.add.others | Allows to add players to any chunks |
-| /gs trust <name> [radius\|all] | gs.trust | Add a player to your current chunk **or** your claims within given radius **or** all your claims and grant him further privileges like edition flags and add/remove other players |
+| /gs trust \<name\> [radius\|all] | gs.trust | Add a player to your current chunk **or** your claims within given radius **or** all your claims and grant him further privileges like edition flags and add/remove other players |
 | | gs.trust.others | Allows to do that on any claim |
-| /gs remove <name> [radius\|all] | gs.remove | Remove a player from your current chunk **or** your claims within given radius **or** all your claims |
+| /gs remove \<name\> [radius\|all] | gs.remove | Remove a player from your current chunk **or** your claims within given radius **or** all your claims |
 | | gs.remove.others | Allows to do that on any claim |
-| /gs deny <name> [radius\|all] | gs.deny | Denies a player to access your current chunk **or** your claims within given radius **or** all your claims. Also prevents use of Enderpearl |
+| /gs deny \<name\> [radius\|all] | gs.deny | Denies a player to access your current chunk **or** your claims within given radius **or** all your claims. Also prevents use of Enderpearl |
 | | gs.deny.others | Allows to do that on any claim |
 | /gs protect [radius] | gs.protect | Protects the current chunk or an amount of chunks within given radius. Depending on configuration the player needs to provide enough protection blocks or funds to complete request. |
 | /gs unprotect [radius\|all] |	gs.unprotect | Unclaims your current chunk **or** your claims within given radius **or** all your claims |
 | | gs.unprotect.others | Allows to do that on any claim |
-| /gs setowner <name> [radius\|all] | gs.setowner | Transfers the ownership of your current chunk **or** your claims within given radius **or** all your claims to another player |
+| /gs setowner \<name\> [radius\|all] | gs.setowner | Transfers the ownership of your current chunk **or** your claims within given radius **or** all your claims to another player |
 | | gs.setowner.others | Allows to do that on any claim |
 | /gs help [topic] [page] | gs.help | Show help messages depending on players permissions. For some topics are further explanations available |
 | /gs list [name|radius] [value] | gs.list | List your own claims **or** from another player **or** within a given radius |
 | | gs.list.others | Allows to use the [name] parameter |
 | | gs.list.radius | Allows to use the [radius] parameter |
-| /gs dispute <message> | gs.dispute | Reports a claim to a staff member with the provided reason|
-| /gs md <tp\|close> <number> [message] | gs.md | *Manage disputes*, teleports to the reporters location **or** close an open dispute with an optional reason |
+| /gs dispute \<message\> | gs.dispute | Reports a claim to a staff member with the provided reason|
+| /gs md \<tp\|close\> \<number\> [message] | gs.md | *Manage disputes*, teleports to the reporters location **or** close an open dispute with an optional reason |
 | /gs weanywhere | gs.weanywhere | Allows using WorldEdit everywhere. Also depends on `gs.bypass.claim` to build on others claims. Disabled by default, also see `gs.bypass.we` |
 
 ###Console only commands
 #####Trim world
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
-| gs trim <worldname> [radius] | - | Trim unused chunks from a world. Radius gives the amount of chunks around claimed areas which NOT should be trimmed. If no radius is given a default value of, 12 chunks will be used. Do not use when using WorldBorder! |
+| gs trim \<worldname\> [radius] | - | Trim unused chunks from a world. Radius gives the amount of chunks around claimed areas which NOT should be trimmed. If no radius is given a default value of, 12 chunks will be used. Do not use when using WorldBorder! |
 | gs trim confirm | - | Security question |
 
 
@@ -46,7 +46,7 @@
 
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
-| gs purge <user\|coord\|world\|days> <value> [anothervalue] [regen] | - | Purges chunks as defined |
+| gs purge \<user\|coord\|world\|days\> \<value\> [anothervalue] [regen] | - | Purges chunks as defined |
 | gs purge confirm | - | Security question |
 
 The purging command is very complex, so here are a few examples for proper usage.
