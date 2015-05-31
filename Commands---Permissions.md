@@ -6,7 +6,7 @@
 
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
-|/gs flag <flag> <value> [radius\|all] | gs.flag.* | Sets/edits a flag on the chunk you are standing on **or** all claimed chunks within the given radius **or** all your claims |
+|/gs flag \<flag\> \<value\> [radius\|all] | gs.flag.* | Sets/edits a flag on the chunk you are standing on **or** all claimed chunks within the given radius **or** all your claims |
 | | gs.flag.*.others | Allows to do that on any claim |
 |/gs info [player] | gs.info | Show information about the current claim like coordinates, added/trusted/denied users and flags |
 | | gs.info.others | Allows to provide a player name to see generic information about the player like number of claims |
