@@ -34,6 +34,8 @@
 | /gs weanywhere | gs.weanywhere | Allows using WorldEdit everywhere. Also depends on `gs.bypass.claim` to build on others claims. Disabled by default, also see `gs.bypass.we` |
 
 ###Console only commands
+| Command | Permission | Purpose |
+|-----------------|-----------------|-----------------|
 | gs trim <worldname> [radius] | - | Trim unused chunks from a world. Radius gives the amount of chunks around claimed areas which NOT should be trimmed. If no radius is given a default value of, 12 chunks will be used. Do not use when using WorldBorder! |
 | gs trim confirm | - | Security question |
 
@@ -44,6 +46,7 @@
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
 | gs purge <user\|coord\|world\|days> <value> [anothervalue] [regen] | - | Purges chunks as defined |
+| gs purge confirm | - | Security question |
 
 The purging command is very complex, so here are a few examples for proper usage.
 
