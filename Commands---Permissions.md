@@ -1,1 +1,132 @@
+##Proper formatting to come.
 A table will list all commands, their permissions and a description.
+
+flag		gs.flag.* # Individual permission for each flag
+		gs.flag.*.others #Allow adding flags to non-owned claims -> Admin bypass
+/gs flag <flag> <value> [radius|all] # value can either be boolean or an array
+Manage claim flags in current chunk or chunks within given radius X or all
+
+info		gs.info
+		gs.info.others 
+/gs info [player]
+Show info on claim at current location
+Show info at a provided location
+Show info for a provided user
+
+show		gs.show
+		gs.show.others
+/gs show
+Highlights the claims corners with glowstone for a few seconds
+Highlight chunks connected to each other as one?
+Combine both and just show for each chunk which is connected to the current one glowstone in the corners
+
+add		gs.add
+		gs.add.others
+/gs add <name> [radius]
+Add user to all your claims or within given radius
+trust		gs.trust
+		gs.trust.others
+/gs trust <name> [radius]
+Add user all your claims or within given radius and allow them to have some control over a claim, like co-owner or so
+
+remove	gs.remove
+		gs.remove.others
+/gs remove <name> [radius]
+Remove a player all your claims or within given radius from added, trusted or denied
+
+deny		gs.deny
+		gs.deny.others
+/gs deny <name> [radius]
+Deny a player from all your claims or by given radius  X
+Prevent Enderpearl
+
+protect	gs.protect #others doesn’t make much sense here
+/gs protect [radius]
+Protect a single chunk (auto mode)
+Protect an area (auto mode)
+
+unprotect	gs.unprotect
+		gs.unprotect.others
+/gs unprotect [radius|all]
+Unprotect current chunk or chunks within given radius X or all
+
+setowner	gs.setowner
+		gs.setowner.others
+/gs setowner <name> [radius|all]
+Transfers ownership of an area
+Transfer ownership of claims within given radius X
+Transfer ownership of ALL your claims
+
+help		gs.help
+		gs.help.all #show all help entries even user does not have all permission? 
+probably useless.
+/gs help [topic] [page] # e.g. 2, 3 ….
+List commands that you have access to
+Provide further details on each command if available
+
+
+
+purge	due console use no permission required
+gs purge <user|coord|world|days> <value> [anothervalue] [regen]
+gs purge confirm #security question!
+gs purge user Empire92 regen #Remove and regen all chunks of Empire92
+gs purge coord grundsteinworld 41;-16:5 #will unclaim all claims in grundsteinworld at chunk x41z-16 with radius of 5 chunks
+gs purge world grundsteinworld #remove all protections from world grundsteinworld but does not regenerate them
+gs purge days grundsteinworld 30 regen #Purge/regen all chunks in grundsteinworld of playser that haven been online for 30 days
+Console only
+Purge expired claims
+Purge claims by a user
+Purge claims in an area
+Purge claims in a world
+Option to remove and regen
+Option to remove and not regen
+I think the syntax of purge needs to be enhanced. Very confusing.
+
+trim	due console use no permission required
+gs trim <worldname> [radius]
+gs trim confirm #security question!
+Trim chunks from world
+Radius gives the amount of chunks around claimed areas which NOT should be trimmed. If no radius is given a default value of, whatever, 12 chunks will be used.
+Console only?
+
+list		gs.list
+		gs.list.others
+		gs.list.radius #check which players have claims in a given radius
+/gs list [name|radius] [value]
+List own claims
+List players claims
+List claims in area
+
+dispute:	gs.dispute
+/gs dispute <message>
+Dispute an “Area”
+Admins will have a queue that will notify them of any disputes
+Maybe hook into well known ticket systems like petitions? If present. Maybe, low priority though. 
+
+
+weanywhere	gs.weanywhere
+/gs weanywhere
+Toggle use of WorldEdit within areas owned by other players. Disabled by default if gs.bypass.we is not set
+
+
+
+##Permission nodes which are not related to any command
+gs.place
+Allows to place manuell protection blocks
+Needed for example to disallow auto claim and use blocks only
+See gs.protect
+
+gs.bypass.deny
+Allow players to enter denied areas
+
+gs.bypass.notify
+Do not notify claim owners on entering if notify flag has been set (vanish…)
+
+gs.bypass.pvp
+Allows to use PVP even the pvp flag has been set to deny (maybe some kids like this to troll their players …)
+
+gs.bypass.we
+Allow WorldEdit everywhere at all
+
+gs.bypass.claim
+Can build in area without being owner, add or trust
