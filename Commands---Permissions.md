@@ -1,27 +1,20 @@
-##Proper formatting to come.
-A table will list all commands, their permissions and a description.
+##Commands and permissions
 
-flag		gs.flag.* # Individual permission for each flag
-		gs.flag.*.others #Allow adding flags to non-owned claims -> Admin bypass
-/gs flag <flag> <value> [radius|all] # value can either be boolean or an array
-Manage claim flags in current chunk or chunks within given radius X or all
+**Notes:** 
+- If a radius can provided to a command you need to state it in blocks. Will be rounded to the next chunk.
+- `.others` permission nodes are admin bypasses.
 
-info		gs.info
-		gs.info.others 
-/gs info [player]
-Show info on claim at current location
-Show info at a provided location
-Show info for a provided user
+| Command | Permission | Purpose |
+|-----------------|-----------------|-----------------|
+|/gs flag <flag> <value> [radius\|all] | gs.flag.* | Sets/edits a flag on the chunk you are standing on **or** all claimed chunks within the given radius **or** all your claims |
+| | gs.flag.*.others | Allows to do that on all claims regardless you are owner or trusted |
+|/gs info [player] | gs.info | Show information about the current claim like coordinates, added/trusted/denied users and flags |
+| | gs.info.others | Allows to provide a player name to see generic information about the player like number of claims |
+| /gs show | gs.show | Highlights the corners of the current chunk and all chunks you own that are connected to it|
+| | gs.show.others | Allows to highlight chunks owned by any player |
+| /gs add <name> [radius\|all] | gs.add | Add a player to your current chunk **or** your claims within given radius **or** all your claims so he can place and break blocks, access chests... |
+| | gs.add.others | Allows to add players to any chunks |
 
-show		gs.show
-		gs.show.others
-/gs show
-Highlights the claims corners with glowstone for a few seconds
-Highlight chunks connected to each other as one?
-Combine both and just show for each chunk which is connected to the current one glowstone in the corners
-
-add		gs.add
-		gs.add.others
 /gs add <name> [radius]
 Add user to all your claims or within given radius
 trust		gs.trust
