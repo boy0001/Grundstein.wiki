@@ -39,22 +39,22 @@
 
 
 ####Purging specific chunks
-| gs purge <user|coord|world|days> <value> [anothervalue] [regen] | - | Purges chunks as defined |
+The purging command is very complex, so here are a few examples for proper usage.
+**Note:** Will probably revised some day!
+
+| Command | Permission | Purpose |
+|-----------------|-----------------|-----------------|
+| gs purge <user\|coord\|world\|days> <value> [anothervalue] [regen] | - | Purges chunks as defined |
 
 
-gs purge confirm #security question!
-gs purge user Empire92 regen #Remove and regen all chunks of Empire92
-gs purge coord grundsteinworld 41;-16:5 #will unclaim all claims in grundsteinworld at chunk x41z-16 with radius of 5 chunks
-gs purge world grundsteinworld #remove all protections from world grundsteinworld but does not regenerate them
-gs purge days grundsteinworld 30 regen #Purge/regen all chunks in grundsteinworld of playser that haven been online for 30 days
-Console only
-Purge expired claims
-Purge claims by a user
-Purge claims in an area
-Purge claims in a world
-Option to remove and regen
-Option to remove and not regen
-I think the syntax of purge needs to be enhanced. Very confusing.
+| Command | Purpose |
+|-----------------|-----------------|
+| gs purge user Empire92 regen | Remove and regen all chunks of Empire92 |
+| gs purge coord grundsteinworld 41;-16:5 | Will unclaim all claims in *grundsteinworld* at chunk *x41 z-16* with radius of *5* chunks |
+| gs purge world grundsteinworld | Remove all protections from world *grundsteinworld* but does not regenerate them |
+| gs purge days grundsteinworld 30 regen | Purge and regenerate all chunks in *grundsteinworld* of all players that have not been online for *30* days |
+
+
 ##Permission nodes which are not related to any command
 gs.place
 Allows to place manuell protection blocks
