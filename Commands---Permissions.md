@@ -7,31 +7,20 @@
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
 |/gs flag <flag> <value> [radius\|all] | gs.flag.* | Sets/edits a flag on the chunk you are standing on **or** all claimed chunks within the given radius **or** all your claims |
-| | gs.flag.*.others | Allows to do that on all claims regardless you are owner or trusted |
+| | gs.flag.*.others | Allows to do that on any claim |
 |/gs info [player] | gs.info | Show information about the current claim like coordinates, added/trusted/denied users and flags |
 | | gs.info.others | Allows to provide a player name to see generic information about the player like number of claims |
 | /gs show | gs.show | Highlights the corners of the current chunk and all chunks you own that are connected to it|
 | | gs.show.others | Allows to highlight chunks owned by any player |
 | /gs add <name> [radius\|all] | gs.add | Add a player to your current chunk **or** your claims within given radius **or** all your claims so he can place and break blocks, access chests... |
 | | gs.add.others | Allows to add players to any chunks |
-
-/gs add <name> [radius]
-Add user to all your claims or within given radius
-trust		gs.trust
-		gs.trust.others
-/gs trust <name> [radius]
-Add user all your claims or within given radius and allow them to have some control over a claim, like co-owner or so
-
-remove	gs.remove
-		gs.remove.others
-/gs remove <name> [radius]
-Remove a player all your claims or within given radius from added, trusted or denied
-
-deny		gs.deny
-		gs.deny.others
-/gs deny <name> [radius]
-Deny a player from all your claims or by given radius  X
-Prevent Enderpearl
+| /gs trust <name> [radius\|all] | gs.trust | Add a player to your current chunk **or** your claims within given radius **or** all your claims and grant him further privileges like edition flags and add/remove other players |
+| | gs.trust.others | Allows to do that on any claim |
+| /gs remove <name> [radius\|all] | gs.remove | Remove a player from your current chunk **or** your claims within given radius **or** all your claims |
+| | gs.remove.others | Allows to do that on any claim |
+| /gs deny <name> [radius\|all] | gs.deny | Denies a player to access your current chunk **or** your claims within given radius **or** all your claims. Also prevents use of Enderpearl |
+| | gs.deny.others | Allows to do that on any claim |
+| /gs protect [radius] | gs.protect | Protects the current chunk or an amount of chunks within given radius. Depending on configuration the player needs to provide enough protection blocks or funds to complete request. |
 
 protect	gs.protect #others doesn’t make much sense here
 /gs protect [radius]
