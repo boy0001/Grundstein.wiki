@@ -39,7 +39,7 @@
 |-----------------|-----------------|-----------------|
 | gs trim \<worldname\> [radius] | - | Trim unused chunks from a world. Radius gives the amount of chunks around claimed areas which NOT should be trimmed. If no radius is given a default value of, 12 chunks will be used. Do not use when using WorldBorder! |
 | gs trim confirm | - | Security question |
-
+| gs reload | gs.reload | Reloads all config and translation files |
 
 #####Purging specific chunks
 **Note:** Will probably revised some day!
