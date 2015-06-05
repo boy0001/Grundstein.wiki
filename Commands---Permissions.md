@@ -26,7 +26,7 @@
 | /gs setowner \<name\> [radius\|all] | gs.setowner | Transfers the ownership of your current chunk **or** your claims within given radius **or** all your claims to another player |
 | | gs.setowner.others | Allows to do that on any claim |
 | /gs help [topic] [page] | gs.help | Show help messages depending on players permissions. For some topics are further explanations available |
-| /gs list [name|radius] [value] | gs.list | List your own claims **or** from another player **or** within a given radius |
+| /gs list [name\|radius] [value] | gs.list | List your own claims **or** from another player **or** within a given radius |
 | | gs.list.others | Allows to use the [name] parameter |
 | | gs.list.radius | Allows to use the [radius] parameter |
 | /gs dispute \<message\> | gs.dispute | Reports a claim to a staff member with the provided reason|
