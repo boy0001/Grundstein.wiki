@@ -29,9 +29,21 @@
 | /gs list [name\|radius] [value] | gs.list | List your own claims **or** from another player **or** within a given radius |
 | | gs.list.others | Allows to use the [name] parameter |
 | | gs.list.radius | Allows to use the [radius] parameter |
-| /gs dispute \<message\> | gs.dispute | Reports a claim to a staff member with the provided reason|
-| /gs md \<tp\|close\|ban\> \<number\|player\> [message] | gs.md | *Manage disputes*, teleports to the reporters location **or** close an open dispute with an optional reason **or** ban a player from using disputes |
 | /gs weanywhere | gs.weanywhere | Allows using WorldEdit everywhere. Also depends on `gs.bypass.claim` to build on others claims. Disabled by default, also see `gs.bypass.we` |
+
+
+#####Disputes and dispute management
+| Command | Permission | Purpose |
+|-----------------|-----------------|-----------------|
+| /gs dispute \<message\> | gs.dispute | Reports a claim to a staff member with the provided reason|
+| /gs md \<tp\|close\|ban\|unban\|purge\|list\> \<number\|player\|days\> [message] | gs.md.* | *Manage disputes*|
+| Further details: | - | - |
+| /gs md list | gs.md.list | List all open disputes |
+| /gs md tp \<number\> | gs.md.tp | Teleports to a given dispute number, see `/gs md list` |
+| /gs md close \<number\> \[message]\ | gs.md.close | Close dispute with an optional reason. |
+| /gs md ban \[player\] | gs.md.ban | List players banned from disputes **or** ban given playername from disputes. |
+| /gs md unban \[player\] | gs.md.unban | List players banned from disputes **or** unban given playername from disputes. |
+| /gs md purge \<days\> | gs.md.purge | Purge all closed disputes older than given number of days. |
 
 ###Console only commands
 #####Trim world
