@@ -40,7 +40,7 @@
 | Further details: | - | - |
 | /gs md list | gs.md.list | List all open disputes |
 | /gs md tp \<number\> | gs.md.tp | Teleports to a given dispute number, see `/gs md list` |
-| /gs md close \<number\> \[message]\ | gs.md.close | Close dispute with an optional reason. |
+| /gs md close \<number\> \[message\] | gs.md.close | Close dispute with an optional reason. |
 | /gs md ban \[player\] | gs.md.ban | List players banned from disputes **or** ban given playername from disputes. |
 | /gs md unban \[player\] | gs.md.unban | List players banned from disputes **or** unban given playername from disputes. |
 | /gs md purge \<days\> | gs.md.purge | Purge all closed disputes older than given number of days. |
