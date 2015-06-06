@@ -4,7 +4,7 @@
 - If a radius can provided to a command you need to state it in blocks. Will be rounded to the next chunk.
 - `.others` permission nodes are admin bypasses.
 - \< \> must be stated in order to use the command properly
-- \\[ \] are optional.
+- \[ ] are optional.
 - \[\< \>\] contains needed as well as optional parameters. Check description for details.
 
 | Command | Permission | Purpose |
