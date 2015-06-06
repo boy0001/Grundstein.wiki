@@ -57,21 +57,18 @@
 | gs reload | gs.reload | Reloads all config and translation files |
 
 #####Purging specific chunks
-**Note:** Will probably revised some day!
-
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
-| gs purge \<user\|coord\|world\|days\> \<value\> [anothervalue] [regen] | - | Purges chunks as defined |
+| gs purge p:<player> r:<radius> c:<center> e:<timediff> w:<world> -regen | gs.purge | Purges chunks as defined |
 | gs purge confirm | - | Security question |
 
-The purging command is very complex, so here are a few examples for proper usage.
-
+######Further instructions:
 | Command | Purpose |
 |-----------------|-----------------|
-| gs purge user Empire92 regen | Remove and regen all chunks of Empire92 |
-| gs purge coord grundsteinworld 41;-16:5 | Will unclaim all claims in *grundsteinworld* at chunk *x41 z-16* with radius of *5* chunks |
-| gs purge world grundsteinworld | Remove all protections from world *grundsteinworld* but does not regenerate them |
-| gs purge days grundsteinworld 30 regen | Purge and regenerate all chunks in *grundsteinworld* of all players that have not been online for *30* days |
+| gs purge p:Empire92 -regen | Remove and regen all chunks of Empire92 |
+| gs purge w:grundsteinworld c:41;-16 r:5 | Will unclaim all claims in *grundsteinworld* at chunk *x41 z-16* with radius of *5* chunks but does not regenerated them |
+| gs purge w:grundsteinworld | Remove all protections from world *grundsteinworld* but does not regenerate them |
+| gs purge w:grundsteinworld e:30 -regen | Purge and regenerate all chunks in *grundsteinworld* of all players that have not been online for *30* days |
 
 
 ##Permission nodes which are not related to any command
