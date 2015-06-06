@@ -9,14 +9,14 @@ Grundstein allows to set individual flags on each claim or chunk. These flags ca
 
 
 ####Flag Values
-| Type | Possible values | Explanation | Example |
-|-----------------|-----------------|-----------------|-----------------|
-| Boolen | TRUE\|FALSE | Simple on or off setting. | /gs flag pvp false all | 
+| Type | Possible values | Explanation | 
+|-----------------|-----------------|-----------------|
+| Boolen | TRUE\|FALSE | Simple on or off setting. |
 | String | a-zA-Z0-9,.- | Can be an array of characters like a sentence. |
 
 ####Available Flags
-| Flag | Permission | Value | Purpose |
-|-----------------|-----------------|-----------------|-----------------|
-| pvp | gs.flag.pvp | Boolean | Toggle PVP |
-| greeting | gs.flag.greeting | String | /gs flag greeting Hello World |
-| greeting | gs.flag.farewell | String | /gs flag farewell I will miss you |
+| Flag | Permission | Value | Purpose | Example |
+|-----------------|-----------------|-----------------|-----------------|-----------------|
+| pvp | gs.flag.pvp | Boolean | Toggle PVP | /gs flag pvp false all | 
+| greeting | gs.flag.greeting | String | Sets an individual greeting | /gs flag greeting Hello World |
+| greeting | gs.flag.farewell | String | Sets an individual farewell message |/gs flag farewell I will miss you |
