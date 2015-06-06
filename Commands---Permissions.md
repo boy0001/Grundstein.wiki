@@ -43,7 +43,7 @@
 | /gs md close \<number\> \[message\] | gs.md.close | Close dispute with an optional reason. |
 | /gs md ban \[player\] | gs.md.ban | List players banned from disputes **or** ban given playername from disputes. |
 | /gs md unban \[player\] | gs.md.unban | List players banned from disputes **or** unban given playername from disputes. |
-| /gs md purge \<days\> | gs.md.purge | Purge all closed disputes older than given number of days. |
+| /gs md purge \<days\> | gs.md.purge | Purge all closed disputes older than given number of days. Use `-1` do purge **ALL** disputes including open ones. |
 
 ###Console only commands
 #####Trim world
