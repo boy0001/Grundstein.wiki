@@ -36,9 +36,9 @@
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
 | /gs dispute \<message\> | gs.dispute | Reports a claim to a staff member with the provided reason|
-| /gs md \<tp\|close\|ban\|unban\|purge\|list\> \<number\|player\|days\> [message] | gs.md.* | *Manage disputes*|
+| /gs md \<tp\|close\|ban\|unban\|purge\|list\> \<number\|player\|days\|page\> [message] | gs.md.* | *Manage disputes*|
 | Further details: | - | - |
-| /gs md list | gs.md.list | List all open disputes |
+| /gs md list \[page\] | gs.md.list | List all open disputes |
 | /gs md tp \<number\> | gs.md.tp | Teleports to a given dispute number, see `/gs md list` |
 | /gs md close \<number\> \[message\] | gs.md.close | Close dispute with an optional reason. |
 | /gs md ban \[player\] | gs.md.ban | List players banned from disputes **or** ban given playername from disputes. |
