@@ -59,7 +59,7 @@
 #####Purging specific chunks
 | Command | Permission | Purpose |
 |-----------------|-----------------|-----------------|
-| gs purge p:\<playe\r> r:\<radius\> c:\<center\> e:\<timediff\> w:\<world\> -regen | gs.purge | Purges chunks as defined |
+| gs purge p:\<player\> r:\<radius\> c:\<center\> e:\<timediff\> w:\<world\> -regen | gs.purge | Purges chunks as defined |
 | gs purge confirm | - | Security question |
 
 ######Further instructions:
