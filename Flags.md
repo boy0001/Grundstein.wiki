@@ -38,4 +38,8 @@ Grundstein allows to set individual flags on each claim or chunk. These flags ca
 
 
 
-
+Todo:
+- ice-melt
+- ice-form
+- vine-grow
+- fly?
