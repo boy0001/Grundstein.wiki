@@ -43,3 +43,4 @@ Todo:
 - ice-form
 - vine-grow
 - fly?
+- gamemode
